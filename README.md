@@ -31,6 +31,7 @@ All research below was done in November–December 2026. Statuses reflect the st
 | [CertiK — Coin Depo](writeups/certik-coindepo.md) | Coin Depo ($20,000 max) | 30 Nov 2026 | 0 findings |
 | [CertiK — stake.link](writeups/certik-stakelink.md) | stake.link ($250,000 max) | 30 Nov 2026 | 0 findings — main candidate refuted by 11/11 fork PoC |
 | [Cantina — Morpho Midnight Adapter](writeups/cantina-morpho-midnight.md) | Morpho Midnight Adapter competition (closed 3 Dec 2026) | Nov 2026 | 2 Low findings, PoC-verified — not submitted (submission fee) |
+| [Cantina — USDai Finding #1114](writeups/cantina-usdai-1114.md) | USDai (Cantina) | 28–30 Nov 2026 | Rejected — out of scope, $0; real behaviour, unpaid category |
 
 ## Proof-of-concept code
 
